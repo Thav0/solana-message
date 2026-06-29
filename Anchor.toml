@@ -1,0 +1,22 @@
+skip_local_validator = true
+
+[toolchain]
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+message = "99ov6ZRYrY3c7Bcsogd2WYjwygaF2cDikg6Hw26DxvL4"
+
+[programs.devnet]
+message = "99ov6ZRYrY3c7Bcsogd2WYjwygaF2cDikg6Hw26DxvL4"
+
+[provider]
+cluster = "devnet"
+wallet = "/Users/gusthvo/Downloads/solana/challenge1/devnet-wallet.json"
+
+[scripts]
+test = "cargo test"
+
+[hooks]

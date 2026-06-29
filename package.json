@@ -1,0 +1,16 @@
+{
+  "name": "message",
+  "version": "0.1.0",
+  "license": "ISC",
+  "scripts": {
+    "interact": "ts-node app/interact.ts"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.31.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.0"
+  }
+}
